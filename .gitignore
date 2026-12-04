@@ -2,4 +2,3 @@ node_modules/
 *.out.json
 *.0*.rvt
 backup/
-out*/
